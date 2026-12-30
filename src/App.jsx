@@ -1,7 +1,12 @@
-import "./App.css";
+import "./App.scss";
+import IndexTable from "./components/indexTable/IndexTable";
 
 function App() {
-  return <></>;
+  return (
+    <>
+      <IndexTable />
+    </>
+  );
 }
 
 export default App;
