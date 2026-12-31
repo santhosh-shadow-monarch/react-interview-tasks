@@ -9,4 +9,9 @@ export const mainTableContent = [
     taskName: "Counter",
     slug: "/counter",
   },
+  {
+    id: 3,
+    taskName: "Search",
+    slug: "/search-task",
+  },
 ];
